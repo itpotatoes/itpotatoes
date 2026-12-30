@@ -14,6 +14,8 @@ WebRTC, Media over QUIC, and ATSC 3.0—with an emphasis on data representation,
 streaming APIs, signaling, and working end-to-end implementations that connect
 research with media standardization.
 
+Currently working on **synchronized point-cloud and haptic delivery using Media over QUIC (MoQ)**.
+
 ### Research focus
 
 | Point-Cloud Streaming | Haptic Media & Interfaces | Media Delivery Systems |
@@ -23,6 +25,9 @@ research with media standardization.
 
 ### Selected first-author publications
 
+- **WebRTC 기반 다자간 햅틱 전송 시스템의 구현 및 Mesh–SFU 구조 비교**
+  *Journal of Korean Institute of Communications and Information Sciences*, accepted, to appear<br />
+  Multi-user haptic transmission over WebRTC, comparing the latency and scalability of Mesh and SFU architectures
 - [**방송 클라우드 환경에서의 햅틱 데이터 전송을 위한 Haptic Streamer API 규격**](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Ym5121kAAAAJ&citation_for_view=Ym5121kAAAAJ:Y0pCki6q_DkC)
   *KICS Summer Conference*, June 2026, pp. 276–277<br />
   Haptic delivery APIs and hybrid in-band/out-of-band signaling for ATSC 3.0 and OTT environments
