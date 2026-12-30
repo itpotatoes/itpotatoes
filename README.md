@@ -8,20 +8,22 @@ Seoul National University of Science and Technology
 [Lab website](https://sites.google.com/site/btlabsnut)
 
 I research how immersive and multisensory media can be delivered as responsive,
-interactive experiences. My work connects **real-time point-cloud streaming**,
-**haptic communication**, and **real-time and broadcast media systems** built on
-WebRTC, Media over QUIC, and ATSC 3.0—with an emphasis on data representation,
-streaming APIs, signaling, and working end-to-end implementations that connect
-research with media standardization.
+interactive experiences. My current work centers on two directions:
 
-Currently working on **synchronized point-cloud and haptic delivery using Media over QUIC (MoQ)**.
+- **Media over QUIC (MoQ)**: synchronized delivery of point clouds and haptics to multiple users
+- **Semantic communication**: sending compact meaning instead of raw data, using knowledge shared by sender and receiver
+
+This builds on my earlier work in real-time point-cloud streaming, haptic
+communication over WebRTC, and ATSC 3.0 media signaling, with an emphasis on
+working end-to-end implementations that connect research with media
+standardization. I am also interested in personalized haptic media.
 
 ### Research focus
 
-| Point-Cloud Streaming | Haptic Media & Interfaces | Media Delivery Systems |
+| Media over QUIC | Semantic Communication | Immersive & Haptic Media |
 |:---:|:---:|:---:|
-| Live volumetric media delivery | Multi-user haptic communication | Real-time delivery over WebRTC and Media over QUIC |
-| Serialization for real-time streaming | Haptic Streamer APIs | ATSC 3.0 and OTT signaling |
+| Synchronized point-cloud and haptic delivery | Meaning-level compression | Live point-cloud streaming |
+| Relay-based multi-user streaming | Shared knowledge and representations | Haptic Streamer APIs and ATSC 3.0 signaling |
 
 ### Selected first-author publications
 
@@ -44,10 +46,10 @@ Currently working on **synchronized point-cloud and haptic delivery using Media 
 
 | Project | Description | Stack |
 |---|---|---|
+| [moq-rs](https://github.com/itpotatoes/moq-rs) | Research fork used to explore the IETF Media over QUIC transport | Rust · QUIC · MoQ |
 | HapRTC (private) | Real-time haptic feedback transmission over WebRTC using bHaptics | WebRTC · HTML |
 | HapRTC-SFU (private) | SFU-based real-time haptic feedback transmission with mediasoup | TypeScript · mediasoup |
-| [moq-rs](https://github.com/itpotatoes/moq-rs) | Research fork used to explore the IETF Media over QUIC transport | Rust · QUIC · MoQ |
 
 ---
 
-<sub>Open to research conversations about immersive media, haptics, WebRTC, and Media over QUIC.</sub>
+<sub>Open to research conversations about Media over QUIC, semantic communication, haptics, and immersive media.</sub>
